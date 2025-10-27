@@ -92,8 +92,8 @@ const Home = () => {
                         ref={viewerRef}
                         className="cloudimage-360"
                         id="product-360"
-                        // data-folder="https://360-view-images.s3.eu-central-1.amazonaws.com/107SchaeferStreetNY/360/"
-                        data-folder="/images/360/"
+                        data-folder="https://360-view-images.s3.eu-central-1.amazonaws.com/107SchaeferStreetNY/360/"
+                        // data-folder="/images/360/"
                         data-filename-x="360_{index}.webp"
                         data-amount-x="100"
                         data-index-zero-base="3"
